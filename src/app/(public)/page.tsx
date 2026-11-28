@@ -92,7 +92,7 @@ export default function HomePage() {
         heroSkills={siteContent.skills}
       />
 
-      <div className="space-y-16 pb-20 sm:space-y-24 sm:pb-28 md:space-y-36 md:pb-36">
+      <div className="space-y-10 pb-16 sm:space-y-14 sm:pb-20 md:space-y-20 md:pb-24">
 
         <section className="container px-3 py-6 sm:px-4 md:px-8" aria-labelledby="storyverse-section">
           <StoryverseSection />

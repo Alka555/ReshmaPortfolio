@@ -153,7 +153,7 @@ export const siteContent = {
         title: "DS EP12",
         description: "The Delivery Story — Final part",
         thumbnail:
-          "/images/covers/the_delivery_story_12.jpg",
+          "/images/delivery-final.jpeg",
         href: "https://www.instagram.com/reel/DG0Qe3_TM8u/?gwpx=MWR3bGs2MTJoazUwOQ==",
         label: "Final part",
       },
@@ -301,13 +301,13 @@ export const workSeries: readonly WorkSeries[] = [
     id: "new-joinee",
     title: "New Joinee",
     episodes: 7,
-    cover: "/images/covers/new_joinee.jpg",
+    cover: "/images/nj-1.jpeg",
     items: [
       {
         id: "new-joinee-1",
         title: "New Joinee Part 1",
         description: "New Joinee — Part 1",
-        thumbnail: "/images/covers/new_joinee_1.jpg",
+        thumbnail: "/images/nj-1.jpeg",
         href: "https://www.instagram.com/reel/DdvOsDSp_ZE/?stkn=MWw4NTViNWZnazdzdQ==",
         label: "Part 1",
       },
@@ -333,13 +333,13 @@ export const workSeries: readonly WorkSeries[] = [
     id: "they-met-again",
     title: "They Met Again",
     episodes: 2,
-    cover: "/images/covers/they_met_again.jpg",
+    cover: "/images/tma-1.jpeg",
     items: [
       {
         id: "they-met-again-1",
         title: "They Met Again Episode 1",
         description: "They Met Again — Episode 1",
-        thumbnail: "/images/covers/they_met_again_1.jpg",
+        thumbnail: "/images/tma-1.jpeg",
         href: "https://www.instagram.com/reel/DN-nxmcEoQQ/?igsh=NjIyYmlueXA2NTdr",
         label: "Episode 1",
       },
