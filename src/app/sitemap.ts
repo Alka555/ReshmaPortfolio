@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 import { getProjectsAction } from "@/actions/projects.actions";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://reshmam.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://reshmamuraleedharantp.vercel.app";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [
