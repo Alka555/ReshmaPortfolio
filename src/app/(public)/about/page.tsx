@@ -93,18 +93,15 @@ export default function AboutPage() {
           <SectionHeader
             badgeTag=" My New Venture"
             title="Storyverse"
-            subtitle="A space for thoughts, emotions, and stories that grow from within."
+            subtitle="A universe for the stories, feelings, and characters that live within me."
           />
 
           <div className="space-y-4 text-sm leading-relaxed text-muted-foreground">
             <p>
-              Storyverse is an Instagram space created to hold the thoughts, emotions, and stories that live within Reshma Muraleedharan Tp. Every post—whether it is a story, prose, poetry, or a review—comes from a deeply personal place.
+              As a writer, I felt a deep desire to create a space for my thoughts, emotions, and the stories and characters that originate from within me. It was this decision that led me to create the Instagram account called &apos;Storyverse&apos;. Every single post I share through &apos;Storyverse&apos; is close to my heart. It could be a story, prose, poetry, or a review. It may or may not align with reader preferences. That is exactly why I insisted me to choosing the name &apos;Storyverse&apos;. Because I wanted a name that didn&apos;t lean toward any one specific genre.
             </p>
             <p>
-              The name Storyverse was chosen intentionally because it does not belong to one single genre. It is a home for many moods, many voices, and many kinds of storytelling.
-            </p>
-            <p>
-              Blue is also a meaningful part of its identity, and it shaped the visual language of the Storyverse logo from the beginning.
+              Along with this, I would also like to mention another thing. Blue is my favorite color, and that is exactly why I chose blue for the &apos;Storyverse&apos; logo.
             </p>
           </div>
 
