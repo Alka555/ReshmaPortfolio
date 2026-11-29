@@ -3,7 +3,7 @@ export const siteConfig = {
   title: "Reshma Muraleedharan Tp — Content Creator, Writer & Freelancer",
   description:
     "Premium personal creative portfolio of Reshma Muraleedharan Tp. Showcasing Ad Films, Product Videos, Instagram Reels, Creative Writing, Scripts, and Screenplays.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://reshmam.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://reshmamuraleedharantp.vercel.app",
   ogImage: "/images/og-default.jpg",
   owner: "Reshma Muraleedharan Tp",
   codename: "Project Blueframe",
