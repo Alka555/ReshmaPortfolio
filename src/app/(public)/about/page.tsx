@@ -162,7 +162,7 @@ export default function AboutPage() {
         </section> */}
 
         {/* 3. Storytelling Journey */}
-        <section aria-labelledby="journey-heading" className="space-y-10">
+        {/* <section aria-labelledby="journey-heading" className="space-y-10">
           <SectionHeader
             badgeTag="Career Arc"
             title="Storytelling Journey"
@@ -188,7 +188,7 @@ export default function AboutPage() {
               </p>
             </li>
           </ol>
-        </section>
+        </section> */}
 
         {/* 4. CTA Banner */}
         <section aria-label="Contact call-to-action">
